@@ -1,0 +1,30 @@
+/*
+Theme Name: MEFE - Modern Enterprise Framework & Engine
+Description: Modern, responsive ve SEO optimized WordPress teması. Atlas'tan ilham alınarak geliştirilmiş tamamen özgün kod yapısı.
+Author: MEFE Development Team
+Version: 1.0.0
+Requires at least: 5.0
+Tested up to: 6.4
+Requires PHP: 7.4
+License: GPL v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Tags: responsive, modern, business, corporate, flexible-header, custom-menu, featured-images, threaded-comments, translation-ready
+Text Domain: mefe
+Domain Path: /languages
+
+MEFE WordPress Theme, Copyright 2024
+MEFE is distributed under the terms of the GNU GPL
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+*/
+
+/* Theme styles will be loaded from assets/css/main.css */
+@import url('assets/css/main.css');
