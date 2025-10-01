@@ -1,0 +1,242 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-10-23 16:54+0000\n"
+"PO-Revision-Date: 2023-11-01 08:23+0000\n"
+"Language-Team: English (United States)\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Last-Translator: \n"
+"Language: en_US"
+
+#: lib/safirtema/metabox.php:37
+msgid "% yorum"
+msgstr "% comments"
+
+#: comments.php:14
+#, php-format
+msgid "%s YORUM"
+msgid_plural "%s YORUM"
+msgstr[0] "%s COMMENT"
+msgstr[1] "%s COMMENTS"
+
+#: lib/safirtema/metabox.php:37
+msgid "1 yorum"
+msgstr "1 comment"
+
+#: pages/page-contact.php:38
+msgid "ADRES"
+msgstr "ADDRESS"
+
+#: lib/functions/breadcrumbs.php:4
+msgid "Anasayfa"
+msgstr "Home"
+
+#: 404.php:12
+msgid ""
+"Aradığınız sayfa bulunamadı. Sayfa yayından kaldırılmış veya adresi yanlış "
+"yazmış olabilirsiniz. Lütfen arama fonksiyonunu kullanın"
+msgstr ""
+"The page you are looking for is not found. Page might be removed or you "
+"mistyped the address. Please use search bar"
+
+#: lib/functions/breadcrumbs.php:6
+msgid "Arama"
+msgstr "Search"
+
+#: search.php:8
+msgid "Arama Sonuçları"
+msgstr "Search Results"
+
+#: parts/header.php:26
+msgid "Arama yap..."
+msgstr "Search..."
+
+#: single.php:7
+msgid "BENZER KONULAR"
+msgstr "RELATED POSTS"
+
+#: single.php:12
+msgid "BENZER ÜRÜNLER"
+msgstr "RELATED PRODUCTS"
+
+#: comments.php:7
+msgid "Bu yazı şifre korumalıdır!"
+msgstr "This post is password protected!"
+
+#: comments.php:53
+msgid "BİR YORUM YAZIN"
+msgstr "ADD A COMMENT"
+
+#: comments.php:18
+msgid "CEVAPLA"
+msgstr "REPLY"
+
+#: parts/languages.php:8 parts/languages.php:19
+msgid "Dil Seçin"
+msgstr "Language"
+
+#. Name of the template
+msgid "Ekibimiz"
+msgstr "Crew"
+
+#: widgets/crewWidget.php:26
+msgid "Ekip"
+msgstr "Crew"
+
+#: pages/page-contact.php:39
+msgid "EMAIL"
+msgstr "EMAIL"
+
+#: lib/functions/breadcrumbs.php:7
+msgid "Etiketi"
+msgstr "Tag"
+
+#: lib/safirtema/tagshare.php:7
+msgid "ETİKETLER"
+msgstr "TAGS"
+
+#: attachment.php:42
+msgid "Fotoğraf"
+msgstr "Photo"
+
+#: widgets/galleryWidget.php:23
+msgid "Galeri"
+msgstr "Gallery"
+
+#: comments.php:44
+msgid "GÖNDER"
+msgstr "SEND"
+
+#: lib/safirtema/metabox.php:26
+msgid "görüntülenme"
+msgstr "views"
+
+#: comments.php:25
+msgid ""
+"Henüz yorum yapılmamış. İlk yorumu aşağıdaki form aracılığıyla siz "
+"yapabilirsiniz"
+msgstr "No comments yet. You can be the first filling the form below"
+
+#. Description of the theme
+#. URI of the theme
+msgid "https://safirdemo.com/atlas"
+msgstr "https://safirdemo.com/atlas"
+
+#. Author URI of the theme
+msgid "https://safirtema.com"
+msgstr "https://safirtema.com"
+
+#: attachment.php:68
+msgid "Klavye yön tuşlarını kullanarak resimler arasında geçiş yapabilirsiniz"
+msgstr "You can navigate between images with keyboard arrow keys"
+
+#: attachment.php:69
+msgid "Konuya Geri Dön"
+msgstr "Back to Post"
+
+#: lib/safirtema/metabox.php:47 lib/safirtema/tagshare.php:15
+msgid "Konuyu Facebook'ta Paylaş"
+msgstr "Share this on Facebook"
+
+#: lib/safirtema/metabox.php:50 lib/safirtema/tagshare.php:18
+msgid "Konuyu Twitter'da Paylaş"
+msgstr "Share this on Twitter"
+
+#: lib/safirtema/metabox.php:53 lib/safirtema/tagshare.php:21
+msgid "Konuyu Whatsapp'ta Paylaş"
+msgstr "Share this on WhatsApp"
+
+#: comments.php:31
+msgid "Mail adresiniz"
+msgstr "Email address"
+
+#: widgets/referencesWidget.php:20
+msgid "Referans"
+msgstr "Reference"
+
+#. Name of the template
+msgid "Referanslar"
+msgstr "References"
+
+#. Name of the theme
+msgid "Safir Atlas Wordpress Teması"
+msgstr "Safir Atlas Wordpress Theme"
+
+#. Author of the theme
+msgid "Safir Tema"
+msgstr "Safir Tema"
+
+#: lib/functions/breadcrumbs.php:115
+msgid "Sayfa"
+msgstr "Page"
+
+#: 404.php:8 lib/functions/breadcrumbs.php:9
+msgid "Sayfa Bulunamadı"
+msgstr "Page not found"
+
+#: lib/safirtema/social.php:11
+#, php-format
+msgid "Sitemizi %s üzerinden takip edin"
+msgstr "Follow us on %s"
+
+#: attachment.php:43
+msgid "Sonraki"
+msgstr "Next"
+
+#: parts/infoblock.php:21
+msgid "Sosyal Medyada Biz"
+msgstr "Follow us on Social Media"
+
+#. Name of the template
+msgid "Tam Sayfa"
+msgstr "Full page"
+
+#: pages/page-contact.php:40
+msgid "TELEFON"
+msgstr "PHONE"
+
+#: lib/functions/breadcrumbs.php:8
+msgid "Yazar"
+msgstr "Author"
+
+#: lib/safirtema/metabox.php:37
+msgid "Yorum yok"
+msgstr "No comments"
+
+#: comments.php:43
+msgid "Yoruma cevap yazmaktan vazgeç"
+msgstr "Cancel replying"
+
+#: comments.php:42
+msgid "Yorumu Cevapla"
+msgstr "Reply Comment"
+
+#: comments.php:40
+msgid "Yorumunuz"
+msgstr "Comment"
+
+#: comments.php:14 comments.php:23
+msgid "ZİYARETÇİ YORUMLARI"
+msgstr "COMMENTS"
+
+#: attachment.php:41
+msgid "Önceki"
+msgstr "Previous"
+
+#. Name of the template
+#: lib/safirtema/activate.php:10
+msgid "İletişim"
+msgstr "Contact"
+
+#: comments.php:30
+msgid "İsminiz"
+msgstr "Name"
+
+#: list.php:15 list.php:30
+msgid "İçerik bulunamadı"
+msgstr "No posts found"

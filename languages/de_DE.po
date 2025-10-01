@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-10-23 16:54+0000\n"
+"PO-Revision-Date: 2023-11-01 08:24+0000\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Last-Translator: \n"
+"Language: de_DE\n"
+"X-Loco-Version: 2.6.6; wp-6.3.2"
+
+#: lib/safirtema/metabox.php:37
+msgid "% yorum"
+msgstr "% Kommentare"
+
+#: comments.php:14
+#, php-format
+msgid "%s YORUM"
+msgid_plural "%s YORUM"
+msgstr[0] "%s der Kommentar"
+msgstr[1] ""
+"%s \n"
+"Die Kommentare"
+
+#: lib/safirtema/metabox.php:37
+msgid "1 yorum"
+msgstr "Einen Kommentar"
+
+#: pages/page-contact.php:38
+msgid "ADRES"
+msgstr "Die Adresse"
+
+#: lib/functions/breadcrumbs.php:4
+msgid "Anasayfa"
+msgstr "Die Hauptseite"
+
+#: 404.php:12
+msgid ""
+"Aradığınız sayfa bulunamadı. Sayfa yayından kaldırılmış veya adresi yanlış "
+"yazmış olabilirsiniz. Lütfen arama fonksiyonunu kullanın"
+msgstr ""
+"Die gesuchte Seite hat nicht gefunden. Die Seite wurde möglicherweise aus "
+"dem Beitrag entfernt oder Sie haben den Ort möglicherweise falsch "
+"geschrieben. Bitte benutzen Sie Suchfunktionen. "
+
+#: lib/functions/breadcrumbs.php:6
+msgid "Arama"
+msgstr "suchen"
+
+#: search.php:8
+msgid "Arama Sonuçları"
+msgstr "Die Suchergebnisse"
+
+#: parts/header.php:26
+msgid "Arama yap..."
+msgstr "Anruf..."
+
+#: single.php:7
+msgid "BENZER KONULAR"
+msgstr "ÄHNLICHE PUNKTE"
+
+#: single.php:12
+msgid "BENZER ÜRÜNLER"
+msgstr "Die gleiche Produkte"
+
+#: comments.php:7
+msgid "Bu yazı şifre korumalıdır!"
+msgstr "Dieser Beitrag ist passwortgeschützt!"
+
+#: comments.php:53
+msgid "BİR YORUM YAZIN"
+msgstr "SCHREIBEN SIE EINEN KOMMENTAR"
+
+#: comments.php:18
+msgid "CEVAPLA"
+msgstr "antworten"
+
+#: parts/languages.php:8 parts/languages.php:19
+msgid "Dil Seçin"
+msgstr "Wählen Sprache"
+
+#. Name of the template
+msgid "Ekibimiz"
+msgstr "Unser Team"
+
+#: widgets/crewWidget.php:26
+msgid "Ekip"
+msgstr "Das Team"
+
+#: pages/page-contact.php:39
+msgid "EMAIL"
+msgstr "E-Mail"
+
+#: lib/functions/breadcrumbs.php:7
+msgid "Etiketi"
+msgstr "Das Etikett"
+
+#: lib/safirtema/tagshare.php:7
+msgid "ETİKETLER"
+msgstr "Die Etikette"
+
+#: attachment.php:42
+msgid "Fotoğraf"
+msgstr "Das Foto"
+
+#: widgets/galleryWidget.php:23
+msgid "Galeri"
+msgstr "Die Galerie"
+
+#: comments.php:44
+msgid "GÖNDER"
+msgstr "SENDEN"
+
+#: lib/safirtema/metabox.php:26
+msgid "görüntülenme"
+msgstr "Ansichten"
+
+#: comments.php:25
+msgid ""
+"Henüz yorum yapılmamış. İlk yorumu aşağıdaki form aracılığıyla siz "
+"yapabilirsiniz"
+msgstr ""
+"Es gibt noch keine Kommentare. Sie können den ersten Kommentar über das "
+"unten stehende Formular"
+
+#. Description of the theme
+#. URI of the theme
+msgid "https://safirdemo.com/atlas"
+msgstr "https://safirdemo.com/atlas"
+
+#. Author URI of the theme
+msgid "https://safirtema.com"
+msgstr "https://safirtema.com"
+
+#: attachment.php:68
+msgid "Klavye yön tuşlarını kullanarak resimler arasında geçiş yapabilirsiniz"
+msgstr ""
+"Sie können zwischen den Bildern mit den Pfeiltasten der Tastatur wechseln"
+
+#: attachment.php:69
+msgid "Konuya Geri Dön"
+msgstr "Zurück zum Thema"
+
+#: lib/safirtema/metabox.php:47 lib/safirtema/tagshare.php:15
+msgid "Konuyu Facebook'ta Paylaş"
+msgstr "Teilen das Thema auf Facebook"
+
+#: lib/safirtema/metabox.php:50 lib/safirtema/tagshare.php:18
+msgid "Konuyu Twitter'da Paylaş"
+msgstr "Teilen das Thema auf Twitter"
+
+#: lib/safirtema/metabox.php:53 lib/safirtema/tagshare.php:21
+msgid "Konuyu Whatsapp'ta Paylaş"
+msgstr "Teilen das Thema auf Whatsapp"
+
+#: comments.php:31
+msgid "Mail adresiniz"
+msgstr "Die Postadresse"
+
+#: widgets/referencesWidget.php:20
+msgid "Referans"
+msgstr "Die Referenz"
+
+#. Name of the template
+msgid "Referanslar"
+msgstr "Die Referenzen"
+
+#. Name of the theme
+msgid "Safir Atlas Wordpress Teması"
+msgstr "Safir Atlas Wordpress Thema"
+
+#. Author of the theme
+msgid "Safir Tema"
+msgstr "Safir Tema"
+
+#: lib/functions/breadcrumbs.php:115
+msgid "Sayfa"
+msgstr "Die Seite"
+
+#: 404.php:8 lib/functions/breadcrumbs.php:9
+msgid "Sayfa Bulunamadı"
+msgstr "Seite nicht gefunden"
+
+#: lib/safirtema/social.php:11
+#, php-format
+msgid "Sitemizi %s üzerinden takip edin"
+msgstr "Folgen Sie unserer Seite in % s"
+
+#: attachment.php:43
+msgid "Sonraki"
+msgstr "nächste"
+
+#: parts/infoblock.php:21
+msgid "Sosyal Medyada Biz"
+msgstr "Wir in Social Media "
+
+#. Name of the template
+msgid "Tam Sayfa"
+msgstr "Die ganze Seite"
+
+#: pages/page-contact.php:40
+msgid "TELEFON"
+msgstr "das Telephon"
+
+#: lib/functions/breadcrumbs.php:8
+msgid "Yazar"
+msgstr "Der Autor/Die Autorin"
+
+#: lib/safirtema/metabox.php:37
+msgid "Yorum yok"
+msgstr "Keinen Kommentar"
+
+#: comments.php:43
+msgid "Yoruma cevap yazmaktan vazgeç"
+msgstr "Auf Kommentare nicht mehr antworten"
+
+#: comments.php:42
+msgid "Yorumu Cevapla"
+msgstr "Antwort-Kommentar"
+
+#: comments.php:40
+msgid "Yorumunuz"
+msgstr "Ihr Kommentar"
+
+#: comments.php:14 comments.php:23
+msgid "ZİYARETÇİ YORUMLARI"
+msgstr "Besucher Kommentare"
+
+#: attachment.php:41
+msgid "Önceki"
+msgstr "vorig"
+
+#. Name of the template
+#: lib/safirtema/activate.php:10
+msgid "İletişim"
+msgstr "Kommunikation"
+
+#: comments.php:30
+msgid "İsminiz"
+msgstr "Der Name"
+
+#: list.php:15 list.php:30
+msgid "İçerik bulunamadı"
+msgstr "Kein Inhalt"
